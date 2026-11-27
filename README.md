@@ -1,16 +1,7 @@
 # SpendWise – Personal Budget & Expense Tracker
 
-SpendWise is a responsive personal finance web application that helps users record income and expenses, view their balance, understand spending by category, and set a monthly spending budget.
-
-## Features
-- Add income and expense transactions.
-- Categorize transactions and record their dates.
-- Automatically calculate total income, expenses, and balance.
-- Visualize expense categories with a doughnut chart.
-- Set a monthly budget and track progress.
-- Delete transactions.
-- Save data in the browser using local storage.
-- Responsive layout for desktop and mobile screens.
+## Project Description
+SpendWise is a responsive personal finance web application designed to help users manage their money, record income and expenses, monitor spending habits, and plan monthly budgets.
 
 ## Technologies Used
 - HTML5
@@ -20,34 +11,42 @@ SpendWise is a responsive personal finance web application that helps users reco
 - Git and GitHub
 - Netlify
 
-## Project Structure
-```text
-spendwise/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-```
+## GitHub Repository Information
+**Repository Name:** spendwise
 
-## Run Locally
-1. Download or clone this repository.
-2. Open the project folder in Visual Studio Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
+**GitHub Username:** mahamudalasow2116-ctrl
 
-## GitHub Repository
-Add your public GitHub repository URL here after creating the repository.
+**Repository URL:** https://github.com/mahamudalasow2116-ctrl/spendwise
 
-## Live Website
-Add your published Netlify URL here after deployment.
+**Branch:** main
 
-## Deployment Summary
-The project can be deployed by importing its public GitHub repository into Netlify. Since this is a static HTML, CSS, and JavaScript website, no build command is required and the publish directory is the repository root (`.`). Netlify can then automatically publish new commits pushed to the connected branch.
+## Live Netlify Website
+**Live Website:** https://spendwise-olrq.netlify.app/
 
-## Challenges Encountered
-Deployment challenges may include connecting the correct GitHub repository, selecting the correct publish directory, and checking that stylesheet and JavaScript paths work on the live site. Record the actual challenges experienced during your deployment here.
+## Deployment Process Summary
+1. Organized the SpendWise project files.
+2. Created a public GitHub repository.
+3. Uploaded the project files to GitHub.
+4. Connected the GitHub repository to Netlify.
+5. Configured the deployment settings.
+6. Published the website on Netlify.
+7. Obtained the live website URL.
+8. Prepared to test continuous deployment by updating the project and pushing changes to GitHub.
+
+## Challenges Encountered During Deployment
+- Connecting GitHub to Netlify.
+- Selecting the correct repository and deployment settings.
+- Configuring the correct publishing directory.
+- Understanding how automatic deployment works.
 
 ## Lessons Learned
-This project provides practical experience in organizing a web application, using GitHub for version control, publishing a static website with Netlify, testing a live website, and understanding continuous deployment.
+- How to publish a website using Netlify.
+- How to manage project files using GitHub.
+- How to connect a GitHub repository to Netlify.
+- How continuous deployment works.
+- How to test and maintain a live website.
 
-## Author
-Developed as a learning project for the PLP Academy ILO Cohort Software Engineering Training.
+## Conclusion
+SpendWise demonstrates practical knowledge of web development, version control, web hosting, and continuous deployment.
+
+Developed as part of the PLP Academy ILO Cohort Software Engineering Training.
